@@ -8,9 +8,9 @@ class Node:
     def __init__(self, name, is_dir, content="", parent=None, binary=False):
         self.name = name
         self.is_dir = is_dir
-        self.content = content            # isi file (teks, atau base64 kalau binary)
-        self.binary = binary              # True untuk gambar/PDF/dll
-        self.children = {}                # anak-anak (kalau folder)
+        self.content = content
+        self.binary = binary
+        self.children = {}
         self.parent = parent
         self.created = self.modified = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
